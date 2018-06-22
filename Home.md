@@ -12,6 +12,6 @@ Don't know where to start? Check here.
 
 What are the recommended settings to use with Chameleon?
 
-### [Report a bug]()
+### [Report a bug](https://github.com/sereneblue/chameleon/wiki/Report-a-bug)
 
 Found a bug? Please read this before creating an issue.
