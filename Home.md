@@ -6,7 +6,7 @@
 
 You can install Chameleon by visiting the addon page on AMO [here](https://addons.mozilla.org/en-US/firefox/addon/chameleon-ext/). By default, Firefox checks for addon updates once every 24 hours. You can manually update Chameleon by visiting the about:addons page. Select the gear icon and press `Check for Updates`.
 
-### [General Usage]()
+### [General Usage](https://github.com/sereneblue/chameleon/wiki/General-Usage)
 
 Don't know where to start? Check here.
 
