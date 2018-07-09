@@ -9,7 +9,7 @@ To learn more about the options each tab offers, visit the links below:
 #### [About](https://github.com/sereneblue/chameleon/wiki/About) 
 - View information about Chameleon
 
-#### [Profile]()
+#### [Profile](https://github.com/sereneblue/chameleon/wiki/Profile)
 - Change your browser profile and enable notifications
 
 #### [Headers]()
