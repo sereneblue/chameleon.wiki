@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/42425908-d42d0762-82f0-11e8-8d5f-f18f092f9aca.png)
+![image](https://user-images.githubusercontent.com/14242625/42789033-ec49623c-8930-11e8-9c8a-9411d04cb20f.png)
 
 The about tab contains:
 
@@ -11,3 +11,5 @@ The about tab contains:
 - If you're having issues, click the `Report a bug` link and submit an issue on GitHub.
 
 - The Wiki link can also be found here.
+
+- Use the export button to export your settings. Using this file, you'll be able to keep track of which settings are enabled. If you're having issues with Chameleon, please post this file in the issue.
