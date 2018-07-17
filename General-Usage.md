@@ -12,7 +12,7 @@ To learn more about the options each tab offers, visit the links below:
 #### [Profile](https://github.com/sereneblue/chameleon/wiki/Profile)
 - Change your browser profile and enable notifications
 
-#### [Headers]()
+#### [Headers](https://github.com/sereneblue/chameleon/wiki/Headers)
 - Change your browser headers
 
 #### [Options]()
