@@ -1,0 +1,239 @@
+![image](https://user-images.githubusercontent.com/14242625/42917281-e40401f2-8ad6-11e8-82bd-5d7a76afa79b.png)
+
+## Script Injection Options
+
+### Enable Script Injection
+
+This option enables script injection. Script injection **is required** if you want to use some of the features in this tab such as disabling WebSockets, spoofing your screen size, and your browser fingerprint.
+
+### Disable WebSockets
+
+Self-explanatory. Disables WebSockets. This will break some web applications that require WebSockets.
+
+### Protect window.name
+
+Can be used to track you across domains. Sets the value of this property to an empty string. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/API/Window/name).
+
+### Screen size spoofing
+
+Spoof your screen size. The options below:
+
+`Default`
+Your real browser screen size.
+
+`Profile`
+A screen size based on your selected browser profile.
+
+`All other values`
+The screen resolution to spoof.
+
+## Standard Options
+
+These features are provided by the [privacy.websites](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites) WebExtension API.
+
+### Enable tracking protection
+
+Tracking protection is a feature provided by Firefox that is enabled when you use private browsing. Tracking protection blocks various trackers such as analytics, advertising, and social sharing. More info can be found [here]().
+
+### Enable first party isolation
+
+**This option will break some sites!**
+
+First party isolation isolates third party cookies to the domain in the address bar. Used to prevent third party cookies from tracking you across domains. This is one of Tor's features that was introduced in Firefox 52. More info can be found [here](https://www.torproject.org/projects/torbrowser/design/#identifier-linkability).
+
+### Enable resist fingerprinting
+
+**This option will break some sites!**
+
+Resist fingerprinting makes the browser report generic information. It will disable some features that can be used to uniquely identify you (WebSpeech, Navigator, local time, etc). If you're using this feature, **don't** use script injection. More info can be found [here](https://wiki.mozilla.org/Security/Fingerprinting).
+
+## Cookie Options
+
+### Cookie Policy
+
+Options:
+
+`Allow all`
+Allow all cookies
+
+`Block all`
+Block all cookies
+
+`Block 3rd party`
+Block all 3rd party cookies
+
+`Allow 3rd party from visited`
+Accept a third-party cookie only if the cookie's top-level domain already has at least one cookie.
+
+## Misc Options
+These options cannot be toggled by Chameleon. You can change them using `about:config`. Be careful, while these options may enhance your privacy, your browsing experience will be degraded. I'm not sure what Mozilla was thinking when some of these feaures were added to Firefox.
+
+- Block active mixed content
+
+		If the page is delivered via HTTPS, HTTP content from certain tags (script, iframe, link, XHR, fetch, object) are blocked. Can break sites.
+
+		Set value to true.
+
+- Block display mixed content
+
+		If the page is delivered via HTTPS, HTTP content from certain tags (img, audio, video, and object subresources) are blocked. Can break sites.
+
+		Set value to true.
+
+- Disable Battery API
+
+		Gives information about your battery's charge level and status. Deprecated.
+
+		Set value to false.
+
+- Disable Browser Pings
+
+		Ping websites when clicking link.
+
+		Set value to false.
+
+- Disable Browsing and download history
+
+		Self-explanatory. Most users will not want to disable this feature. 
+
+		Set value to false.
+
+- Disable CSS visited links
+
+		Can leak your visted links. More info here: https://dbaron.org/mozilla/visited-privacy
+
+		Set value to false.
+
+- Disable Cache (disk)
+
+		Self-explanatory. Most users will not want to disable this feature. 
+
+		Set value to false.
+
+- Disable Cache (memory)
+
+		Self-explanatory. Most users will not want to disable this feature. 
+
+		Set value to false.
+
+- Disable Clipboard Events
+
+		Disabling this feature prevents websites from getting notifications when a user copies, cuts, or pastes something from a page and what has been selected. Will break a few sites if you disable this. (Google Docs)
+
+		Set value to false.
+
+- Disable Context Menu Events
+
+		Disables right click. Will break some web applications.
+
+		Set value to false.
+
+- Disable Device Sensors
+
+		Can be abused to track users and learn about a user's behavior. More info here: https://www.techrepublic.com/article/mozilla-blocks-spy-apis-from-firefox-mobile/
+		
+		Set value to false.
+
+- Disable DNS prefetch
+
+		This feature allows Firefox to proactively perform domain name resolution. Can potentially leak some information.
+
+		Set value to true.
+
+- Disable DOM storage
+
+		Disables local storage. Will break many sites.
+
+		Set value to false.
+
+- Disable DRM
+
+		Disables DRM support. Will break some sites (Spotify, Netflix, etc).
+
+		Set value to false.
+
+- Disable Gamepad API
+
+		Disable the Gamepad API.
+
+		Set value to false.
+
+- Disable Geolocation
+
+		Self-explanatory. This information can be very precise!
+
+		Set value to false.
+
+- Disable Geolocation 2 (set to empty string)
+
+		In addition to the option above.
+
+		Set value to empty string.
+
+- Disable PDF.js
+
+		Disable PDF.js
+
+		Set value to true.
+
+- Disable Pocket
+
+		Disable Mozilla's Pocket service.
+
+		Set value to false.
+
+- Disable Search Suggestions
+
+		Disable search suggestions.
+
+		Set value to false.
+
+- Disable WebGL
+
+		Will break some games. Not neccessary.
+
+		Set value to true. 
+
+- Disable Web Beacons
+
+		https://en.wikipedia.org/wiki/Web_beacon
+
+		Set value to false.
+
+- Limit detectable fonts
+
+		Limiting fonts blocks regular fonts from being downloaded.
+
+		Set value to 0 to limit fonts.
+ 
+- Use click to play for plugins 
+
+		Self-explanatory.
+
+		Set value to true. (Default option is true but you might want to double check)
+
+## Reporting Options
+
+- Disable safe browsing downloads check
+
+		Don't download malware blacklists and don't check downloads.
+
+		Set value to false.
+
+- Disable safe browsing malware check
+
+		Disable malware check.
+
+		Set value to false.
+
+- Disable health report uploads
+
+		Self-explanatory. Consider leaving this enabled if you want to help make Firefox a better browser.
+
+		Set value to false.
+
+- Disable telemetry report
+
+		Self-explanatory. Consider leaving this enabled if you want to help make Firefox a better browser.
+
+		Set value to false.
