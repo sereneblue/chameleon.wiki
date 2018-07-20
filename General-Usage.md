@@ -15,7 +15,7 @@ To learn more about the options each tab offers, visit the links below:
 #### [Headers](https://github.com/sereneblue/chameleon/wiki/Headers)
 - Change your browser headers
 
-#### [Options]()
+#### [Options](https://github.com/sereneblue/chameleon/wiki/Options)
 - Enable privacy enhancing options and harden your Firefox profile
 
 #### [Whitelist]()
