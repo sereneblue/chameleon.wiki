@@ -1,6 +1,6 @@
 ## Welcome to the Chameleon wiki!
 
-## This wiki is a work in progress.
+## This wiki is a work in progress. Last updated 07/19/2018.
 
 ### Installation
 
