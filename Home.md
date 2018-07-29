@@ -1,6 +1,6 @@
 ## Welcome to the Chameleon wiki!
 
-## This wiki is a work in progress. Last updated 07/19/2018.
+## This wiki is a work in progress. Last updated 07/28/2018.
 
 ### Installation
 
@@ -10,7 +10,7 @@ You can install Chameleon by visiting the addon page on AMO [here](https://addon
 
 Don't know where to start? Check here.
 
-### [Recommended Setup]()
+### [Recommended Setup](https://github.com/sereneblue/chameleon/wiki/Recommended-Setup)
 
 What are the recommended settings to use with Chameleon?
 
