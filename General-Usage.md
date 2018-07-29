@@ -18,5 +18,5 @@ To learn more about the options each tab offers, visit the links below:
 #### [Options](https://github.com/sereneblue/chameleon/wiki/Options)
 - Enable privacy enhancing options and harden your Firefox profile
 
-#### [Whitelist]()
+#### [Whitelist](https://github.com/sereneblue/chameleon/wiki/Whitelist)
 - Add websites to a whitelist
