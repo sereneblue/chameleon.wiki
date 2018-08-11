@@ -33,3 +33,11 @@ Domain: wikimedia.org
 Regexp: `.*?.(.jpg|jpeg)`
 
 The above rule will work for all urls that contain `wikimedia.org` that match the regular expression (is a url to a jpg image). 
+
+### Recommended sites to add to the whitelist
+
+Some popular websites may break while using Chameleon. I _strongly_ recommend using your real whitelist profile with these rules to have a pleasant browsing experience.
+
+`youtube.com`
+
+`netflix.com`
