@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/42917281-e40401f2-8ad6-11e8-82bd-5d7a76afa79b.png)
+![image](https://user-images.githubusercontent.com/14242625/44756195-75838e00-aaf7-11e8-85ca-44df60762f7f.png)
 
 ## Script Injection Options
 
@@ -26,6 +26,10 @@ A screen size based on your selected browser profile.
 
 `All other values`
 The screen resolution to spoof.
+
+### Timezone
+
+Select the timezone you'd like to spoof. You should use this option if you're using proxies with an IP in a different timezone.
 
 ## Standard Options
 
