@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/44756195-75838e00-aaf7-11e8-85ca-44df60762f7f.png)
+![image](https://user-images.githubusercontent.com/14242625/45259275-c8323500-b396-11e8-9681-8a6cdc9acd88.png)
 
 ## Script Injection Options
 
@@ -14,7 +14,12 @@ Self-explanatory. Disables WebSockets. This will break some web applications tha
 
 Can be used to track you across domains. Sets the value of this property to an empty string. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/API/Window/name).
 
-### Screen size spoofing
+### Spoof Client Rects
+
+Visit [here](https://browserleaks.com/rects) to learn more about client rects. When this option is enabled, Chameleon will slightly modify the values returned. Give it a try!
+
+Spoof 
+### Spoof Screen Size
 
 Spoof your screen size. The options below:
 
