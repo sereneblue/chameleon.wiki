@@ -32,9 +32,13 @@ Spoof accept encoding to: `gzip, deflate`. More information can be found [here](
 
 Spoof accept language to the selected value. This may change the language of the content returned to the browser. For example, changing Youtube's language between English and Chinese regardless of IP. More information can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept-Language).
 
+***
+
 ## Referer Options
 
 The referer header field is used to determine where the requested page was linked from.
+
+**Do not modify this value in about:config** It will prevent Chameleon from working correctly. 
 
 For example, clicking a search result on search engine X will let the site Y know that the visitor came from search engine X.
 
