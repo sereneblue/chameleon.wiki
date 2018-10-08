@@ -18,7 +18,8 @@ Can be used to track you across domains. Sets the value of this property to an e
 
 Visit [here](https://browserleaks.com/rects) to learn more about client rects. When this option is enabled, Chameleon will slightly modify the values returned. Give it a try!
 
-Spoof 
+**If you're using CanvasBlocker, please make sure that the dom rects option is disabled. It can cause issues with some websites.**
+
 ### Spoof Screen Size
 
 Spoof your screen size. The options below:
