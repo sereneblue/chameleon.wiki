@@ -100,3 +100,7 @@ Sends the scheme, host, and port of the URL.
 
 Before: https://example.com:8080/page?privacy=false&trackingid=XYZ
 After: https://example.com:8080/
+
+### Upgrade Insecure Requests
+
+Sends a request header to upgrade insecure HTTP requests, Lets the server know that the browser prefers HTTPS.
