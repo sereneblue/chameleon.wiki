@@ -10,6 +10,10 @@ This option enables script injection. Script injection **is required** if you wa
 
 Self-explanatory. Disables WebSockets. This will break some web applications that require WebSockets.
 
+### Limit tab history
+
+Spoof tab history number in the window History API.
+
 ### Protect window.name
 
 Can be used to track you across domains. Sets the value of this property to an empty string. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/API/Window/name).
@@ -24,14 +28,11 @@ Visit [here](https://browserleaks.com/rects) to learn more about client rects. W
 
 Spoof your screen size. The options below:
 
-`Default`
-Your real browser screen size.
-
-`Profile`
-A screen size based on your selected browser profile.
-
-`All other values`
-The screen resolution to spoof.
+| Option        | Action        |
+| ------------- |:-------------:|
+| Default      |  Your real browser screen size. |
+| Profile      | A screen size based on your selected browser profile.      |
+| All other values | The screen resolution to spoof.      |
 
 ### Timezone
 
@@ -56,6 +57,17 @@ First party isolation isolates third party cookies to the domain in the address 
 **This option will break some sites!**
 
 Resist fingerprinting makes the browser report generic information. It will disable some features that can be used to uniquely identify you (WebSpeech, Navigator, local time, etc). If you're using this feature, **don't** use script injection. More info can be found [here](https://wiki.mozilla.org/Security/Fingerprinting).
+
+### WebRTC Policy
+
+**This option can break some sites!**
+
+| Option        | Action        |
+| ------------- |:-------------:|
+| Default      |  Show all interfaces |
+| Use Public and Private interface      | Use default route, exposes private associated private address      |
+| Only use Public interface | Hide private IP address      |
+| Disable non-proxified UDP | Disable WebRTC unless using UDP proxy      |
 
 ## Cookie Options
 
