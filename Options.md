@@ -38,6 +38,8 @@ Spoof your screen size. The options below:
 
 Select the timezone you'd like to spoof. You should use this option if you're using proxies with an IP in a different timezone.
 
+If 'IP' is selected, Chameleon will make a request to https://ipapi.co to get the correct timezone based on the IP address of the browser. This request is made when starting Firefox and when selecting the IP option. Chameleon will **not** periodically check your IP to update your browser.
+
 ## Standard Options
 
 These features are provided by the [privacy.websites](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites) WebExtension API.
