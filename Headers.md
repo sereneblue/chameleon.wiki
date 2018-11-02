@@ -8,6 +8,9 @@ This option disables sending the Authorization header. This may break some singl
 
 Enables Do Not Track in the header. This **DOES NOT** mean that you will not get tracked on the web. By enabling this option you are expressing that you _prefer_ not to be tracked. You will have to trust the server to honor your request. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/DNT).
 
+### Prevent Etags tracking
+Etags are used to control how long files are cached by the browser. They can be used to track you online _without cookies_. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/ETag).
+
 ### Spoof Via / X-Forwarded-For
 
 You can fool several sites that obtain your IP address from the Via / X-Forwarded-For header fields. This does not work on most sites but it does for a few. 
