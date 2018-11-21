@@ -212,6 +212,24 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to false.
 
+- Disable SSL Session Identifier
+
+		Disable's SSL Session identifier.
+
+		Create a new boolean entry in about:config with the name security.ssl.disable_session_identifiers and set the value to true.
+
+- Disable SSL False Start
+
+		Disable's SSL False Start.
+
+		Set value to false.
+
+- Disable TLS 0-RTT
+
+		Disable's TLS 0-RTT.
+
+		Set value to false.
+
 - Disable WebGL
 
 		Will break some games. Not neccessary.
