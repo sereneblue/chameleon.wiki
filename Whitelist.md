@@ -1,12 +1,18 @@
-![image](https://user-images.githubusercontent.com/14242625/43815850-b0447882-9a9f-11e8-9c90-d0f3f88d07a8.png)
+![image](https://user-images.githubusercontent.com/14242625/50038449-f3f43500-ffed-11e8-85a1-40087a625091.png)
 
 The whitelist enables you to use a specific profile for a whitelisted url. This is very useful for websites like Youtube that use features that non-Chrome browsers don't support.
 
 If you don't want to spend time creating a whitelist profile, check the box next to `Use real profile for whitelist`.
 
+![image](https://user-images.githubusercontent.com/14242625/50038459-243bd380-ffee-11e8-9d4f-5e61ca3bece1.png)
+
+**v0.10.0+ introduces a new whitelist editor**
+
+![image](https://user-images.githubusercontent.com/14242625/50038490-73820400-ffee-11e8-9972-e4dd8d01d833.png)
+
 ### Add a new rule
 
-To add a new rule to the whitelist, click the `Add new rule` under `Whitelist Rules`.
+To add a new rule to the whitelist, navigate to the whitelist section on the popup. You can either view all whitelist rules or create/edit a rule for the current domain.
 
 Enter the domain that you would like to whitelist, for example, `youtube.com`.
 
@@ -17,8 +23,11 @@ Each rule has several options:
  	- Disable authorization
  	- Disable referer (overrides your referer settings in the headers tab)
  	- Disable websocket
- 	- Disable window.name
+ 	- Protect window.name
+ 	- Enable IP header spoofing (Via/X-Forwarded-For)
  	- Enable spoof screen size (if enabled)
+
+You can also use a specific accept-language for a website. **In order to use this feature Spoof Accept Language must be enabled as well.**
 
 ### Regular Expressions
 
