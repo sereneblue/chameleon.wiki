@@ -89,6 +89,9 @@ Block all 3rd party cookies
 `Allow 3rd party from visited`
 Accept a third-party cookie only if the cookie's top-level domain already has at least one cookie.
 
+`Reject trackers`
+Reject cookies from trackers.
+
 ## Misc Options
 These options cannot be toggled by Chameleon. You can change them using `about:config`. Be careful, while these options may enhance your privacy, your browsing experience will be degraded. I'm not sure what Mozilla was thinking when some of these feaures were added to Firefox.
 
@@ -194,6 +197,12 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to empty string.
 
+- Disable Offline cache
+
+		Disable caching when using offline browsing
+
+		Set value to false.
+
 - Disable PDF.js
 
 		Disable PDF.js
@@ -206,9 +215,21 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to false.
 
+- Disable Resource Timing
+
+		Disable resource timing.
+
+		Set value to false.
+
 - Disable Search Suggestions
 
 		Disable search suggestions.
+
+		Set value to false.
+
+- Disable Search Updates
+
+		Disable search engine update checks.
 
 		Set value to false.
 
@@ -242,6 +263,12 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to false.
 
+- Enable clear offline apps on shutdown
+
+		Clear offline website data
+
+		Set value to true.
+
 - Limit detectable fonts
 
 		Limiting fonts blocks regular fonts from being downloaded.
@@ -256,9 +283,33 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 ## Reporting Options
 
+- Disable data submission
+
+		Self-explanatory
+
+		Set value to false.
+
 - Disable safe browsing downloads check
 
 		Don't download malware blacklists and don't check downloads.
+
+		Set value to false.
+
+- Disable safe browsing downloads check 2
+
+		In addition to the option above.
+
+		Set value to false.
+
+- Disable safe browsing downloads check 3
+
+		In addition to the option above.
+
+		Set value to false.
+
+- Disable safe browsing downloads check 4
+
+		In addition to the option above.
 
 		Set value to false.
 
@@ -268,7 +319,19 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to false.
 
+- Disable safe browsing phishing check
+
+		Self-explanatory.
+
+		Set value to false.
+
 - Disable health report uploads
+
+		Self-explanatory. Consider leaving this enabled if you want to help make Firefox a better browser.
+
+		Set value to false.
+
+- Disable crash report
 
 		Self-explanatory. Consider leaving this enabled if you want to help make Firefox a better browser.
 
@@ -279,3 +342,15 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 		Self-explanatory. Consider leaving this enabled if you want to help make Firefox a better browser.
 
 		Set value to false.
+
+- Disable telemetry report 2
+
+		In addition to the option above.
+
+		Set value to false.
+
+- Disable telemetry server
+
+		In addition to the option above.
+
+		Set value to blank.
