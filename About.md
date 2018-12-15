@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/42789033-ec49623c-8930-11e8-9c8a-9411d04cb20f.png)
+![image](https://user-images.githubusercontent.com/14242625/50038408-3ec17d00-ffed-11e8-9a8b-731623e32d55.png)
 
 The about tab contains:
 
@@ -12,4 +12,6 @@ The about tab contains:
 
 - The Wiki link can also be found here.
 
-- Use the export button to export your settings. Using this file, you'll be able to keep track of which settings are enabled. If you're having issues with Chameleon, please post this file in the issue.
+- Use the export button to export your settings. Using this file, you'll be able to keep track of which settings are enabled. If you're having issues with Chameleon, please post the contents of this file in the issue.
+
+- Use the import button to import exported Chameleon settings. Please don't modify the exported file.
