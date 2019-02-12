@@ -58,9 +58,9 @@ Resist fingerprinting makes the browser report generic information. It will disa
 
 ### Tracking protection mode
 
-On - Enable tracking protection 
-Off - Disable tracking protection
-Enabled in private browsing - Only enable in private windows
+* On - Enable tracking protection 
+* Off - Disable tracking protection
+* Enabled in private browsing - Only enable in private windows
 
 ### WebRTC Policy
 
