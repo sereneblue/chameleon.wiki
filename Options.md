@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/45259275-c8323500-b396-11e8-9681-8a6cdc9acd88.png)
+![image](https://user-images.githubusercontent.com/14242625/52610168-018f3500-2e4e-11e9-8b75-b9ebcc6c2875.png)
 
 ## Script Injection Options
 
@@ -44,10 +44,6 @@ If 'IP' is selected, Chameleon will make a request to https://ipapi.co to get th
 
 These features are provided by the [privacy.websites](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites) WebExtension API.
 
-### Enable tracking protection
-
-Tracking protection is a feature provided by Firefox that is enabled when you use private browsing. Tracking protection blocks various trackers such as analytics, advertising, and social sharing. More info can be found [here]().
-
 ### Enable first party isolation
 
 **This option will break some sites!**
@@ -59,6 +55,12 @@ First party isolation isolates third party cookies to the domain in the address 
 **This option will break some sites!**
 
 Resist fingerprinting makes the browser report generic information. It will disable some features that can be used to uniquely identify you (WebSpeech, Navigator, local time, etc). If you're using this feature, **don't** use script injection. More info can be found [here](https://wiki.mozilla.org/Security/Fingerprinting).
+
+### Tracking protection mode
+
+On - Enable tracking protection 
+Off - Disable tracking protection
+Enabled in private browsing - Only enable in private windows
 
 ### WebRTC Policy
 
