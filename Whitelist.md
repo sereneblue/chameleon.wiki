@@ -1,14 +1,14 @@
-![image](https://user-images.githubusercontent.com/14242625/50038449-f3f43500-ffed-11e8-85a1-40087a625091.png)
+![image](https://user-images.githubusercontent.com/14242625/52893489-b7b68f80-316a-11e9-922c-feb24e98dd23.png)
 
 The whitelist enables you to use a specific profile for a whitelisted url. This is very useful for websites like Youtube that use features that non-Chrome browsers don't support.
 
-If you don't want to spend time creating a whitelist profile, check the box next to `Use real profile for whitelist`.
+If you don't want to spend time creating a whitelist profile, select the `Real Profile` option for your default whitelist profile.
 
-![image](https://user-images.githubusercontent.com/14242625/50038459-243bd380-ffee-11e8-9d4f-5e61ca3bece1.png)
+![image](https://user-images.githubusercontent.com/14242625/52893542-517e3c80-316b-11e9-92b5-bcc1b724e7d1.png)
 
 **v0.10.0+ introduces a new whitelist editor**
 
-![image](https://user-images.githubusercontent.com/14242625/50038490-73820400-ffee-11e8-9972-e4dd8d01d833.png)
+![image](https://user-images.githubusercontent.com/14242625/52893512-fe0bee80-316a-11e9-9c5d-e99f97fde6f1.png)
 
 ### Add a new rule
 
@@ -25,9 +25,11 @@ Each rule has several options:
  	- Disable websocket
  	- Protect window.name
  	- Enable IP header spoofing (Via/X-Forwarded-For)
- 	- Enable spoof screen size (if enabled)
+ 	- Specific browser profile
 
 You can also use a specific accept-language for a website. **In order to use this feature Spoof Accept Language must be enabled as well.**
+
+Using a specific browser profile will spoof the user agent and related browser properties (screen resolution, headers, navigator properties) for that profile.
 
 ### Regular Expressions
 
