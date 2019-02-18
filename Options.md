@@ -40,6 +40,11 @@ Select the timezone you'd like to spoof. You should use this option if you're us
 
 If 'IP' is selected, Chameleon will make a request to https://ipapi.co to get the correct timezone based on the IP address of the browser. This request is made when starting Firefox and when selecting the IP option. Chameleon will **not** periodically check your IP to update your browser.
 
+#### Spoofing limitations
+
+- Timezone spoofing only works with browsers with an English locale. 
+- Timezone spoofing will only spoof dates created with the `Date` constructor without any arguments. This limitation was added to minimize breaking 3rd party libraries that built upon `Date`.
+
 ## Standard Options
 
 These features are provided by the [privacy.websites](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/API/privacy/websites) WebExtension API.
