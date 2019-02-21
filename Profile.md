@@ -35,3 +35,23 @@ You can choose to use your real browser profile or a random browser profile (by 
 When using a random browser profile, you can choose the interval (if you want to use one) of how often to change your profile.
 
 For example, if you want to use `Random Profile (Desktop)`, your browser profile will use a Windows, macOS, or Linux browser and the screen resolution will be a desktop resolution.
+
+#### Script Injection
+
+When script injection is enabled and you are using a profile, several `navigator` properties are automatically spoofed:
+
+- userAgent
+- platform
+- productSub
+- hardwareConcurrency
+- oscpu
+- vendor
+- vendorSub
+- appVersion
+- buildID
+
+If you spoof the accept headers, the spoofed values will also match the selected browser profile.
+
+##### Custom User Agent
+
+Chameleon tries to identify the platform from the user agent of the profile. If you use a custom user agent of a major browser on a major platform, it should be able to correctly spoof the above values. If Chameleon can't identify the platform, the values will not be spoofed.
