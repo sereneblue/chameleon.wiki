@@ -18,3 +18,5 @@ If you've found a bug, please follow the steps below:
 4. Export your settings (can be found in the about tab) and post it in the GitHub issue.
 
 I'll try to resolve the issue as soon as possible.
+
+If you want to gain some programming experience, try [debugging](https://github.com/sereneblue/chameleon/wiki/Debug) Chameleon!
