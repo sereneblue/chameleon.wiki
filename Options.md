@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/52610168-018f3500-2e4e-11e9-8b75-b9ebcc6c2875.png)
+![image](https://user-images.githubusercontent.com/14242625/55770675-333e0a00-5a53-11e9-8543-08e16e711f4e.png)
 
 ## Script Injection Options
 
@@ -6,9 +6,11 @@
 
 This option enables script injection. Script injection **is required** if you want to use some of the features in this tab such as disabling WebSockets, spoofing your screen size, and your browser fingerprint.
 
-### Disable WebSockets
+### WebSockets
 
-Self-explanatory. Disables WebSockets. This will break some web applications that require WebSockets.
+- Allow all websockets
+- Block all 3rd party websocket connections. (different domains)
+- Block all websockets
 
 ### Limit tab history
 
