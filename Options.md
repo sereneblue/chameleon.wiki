@@ -260,6 +260,12 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Set value to false.
 
+- Disable Trusted Recursive Resolver
+
+		Disables Trusted Recursive Resolver. In the near future, Firefox will enable DNS-over-HTTPS (DoH) by default and use Cloudflare as the DNS resolver. Disabling this option allows you to use your existing DNS provider. You can also change the DoH endpoint if you don't want to use Cloudflare.
+
+		Set value to 5.
+
 - Disable WebGL
 
 		Will break some games. Not neccessary.
