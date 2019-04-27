@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/52893489-b7b68f80-316a-11e9-922c-feb24e98dd23.png)
+![image](https://user-images.githubusercontent.com/14242625/56843312-55e16880-6832-11e9-9cc7-cbe1ece562c8.png)
 
 The whitelist enables you to use a specific profile for a whitelisted url. This is very useful for websites like Youtube that use features that non-Chrome browsers don't support.
 
@@ -52,3 +52,11 @@ Some popular websites may break while using Chameleon. I _strongly_ recommend us
 `youtube.com`
 
 `netflix.com`
+
+### IP Rules
+
+![image](https://user-images.githubusercontent.com/14242625/56843121-6c1c1280-688c-11e9-9824-dc8013dcfb84.png)
+
+The IP rules page can be used to manage IP rules. When you select `IP` as the option for timezone or accept-language spoofing, rules set here allow you to select a specific value for an IP/IP range.
+
+After you've added rules, make sure to click the `Reload IP info` button to update your spoofed profile. This is only needed after adding/editing rules without restarting Firefox.
