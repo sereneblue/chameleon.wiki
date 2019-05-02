@@ -57,6 +57,6 @@ Some popular websites may break while using Chameleon. I _strongly_ recommend us
 
 ![image](https://user-images.githubusercontent.com/14242625/56843121-6c1c1280-688c-11e9-9824-dc8013dcfb84.png)
 
-The IP rules page can be used to manage IP rules. When you select `IP` as the option for timezone or accept-language spoofing, rules set here allow you to select a specific value for an IP/IP range.
+The IP rules page can be used to manage IP rules. When you select `IP` as the option for timezone or accept-language spoofing, rules set here allow you to select a specific value for an IP/IP range. A detailed explanation can be found [here](https://github.com/sereneblue/chameleon/issues/179#issuecomment-488703743).
 
 After you've added rules, make sure to click the `Reload IP info` button to update your spoofed profile. This is only needed after adding/editing rules without restarting Firefox.
