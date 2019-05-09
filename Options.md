@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/14242625/55770675-333e0a00-5a53-11e9-8543-08e16e711f4e.png)
+![image](https://user-images.githubusercontent.com/14242625/57416357-0144d280-71ce-11e9-8526-80d2aff5a524.png)
 
 ## Script Injection Options
 
@@ -19,6 +19,10 @@ Spoof tab history number in the window History API.
 ### Protect window.name
 
 Can be used to track you across domains. Sets the value of this property to an empty string. More info can be found [here](https://developer.mozilla.org/en-US/docs/Web/API/Window/name).
+
+### Protect keyboard fingerprint
+
+The way you type can be used to fingerprint you. If you enable this option, your input may lag (depends on your typing speed). There is a small delay between each keystroke you make.
 
 ### Spoof Client Rects
 
