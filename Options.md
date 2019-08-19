@@ -250,13 +250,13 @@ These options cannot be toggled by Chameleon. You can change them using `about:c
 
 		Disables SSL Session identifier.
 
-		Create a new boolean entry in about:config with the name security.ssl.disable_session_identifiers and set the value to true.
+		Create a new boolean entry in about:config with the name security.ssl.disable_session_identifiers and set the value to false.
 
 - Disable SSL False Start
 
 		Disables SSL False Start.
 
-		Set value to false.
+		Set value to true.
 
 - Disable TLS 0-RTT
 
